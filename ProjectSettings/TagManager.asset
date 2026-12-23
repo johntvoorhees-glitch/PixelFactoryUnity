@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Terrain
+    uniqueID: 1001000001
+    locked: 0
+  - name: Resource
+    uniqueID: 1001000002
+    locked: 0
+  - name: Machine
+    uniqueID: 1001000003
+    locked: 0
+  - name: ConveyorItem
+    uniqueID: 1001000004
+    locked: 0
+  - name: BridgeSpan
+    uniqueID: 1001000005
+    locked: 0
+  - name: Overlay
+    uniqueID: 1001000006
+    locked: 0

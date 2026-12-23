@@ -1,0 +1,17 @@
+{
+    "name": "PixelFactory.Unity",
+    "rootNamespace": "PixelFactory.Unity",
+    "references": [
+        "PixelFactory.Core",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
